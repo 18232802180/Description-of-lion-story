@@ -1,0 +1,8 @@
+# WorkBuddy 项目运行数据（日志、临时文件、构建中间产物）
+.workbuddy/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
